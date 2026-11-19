@@ -1,21 +1,21 @@
 # Nombre del proyecto
 
-Equipo E__ · Análisis de Datos Intermedio · Estud-IA (Capa 2)
+Equipo E1 · Análisis de Datos Intermedio · Estud-IA (Capa 2)
 
 ## Brief v1
 
 | Campo | Respuesta |
 |---|---|
-| Usuario y decisión | ¿Quién decide qué, y cada cuánto? |
-| Pregunta | ¿Qué quieres responder? |
-| Fuente con API | Enlace al endpoint (…/resource/xxxx-xxxx.json) |
-| Qué representa una fila | |
-| Campo que la identifica | |
-| Cada cuánto se actualiza | |
-| Dato a confirmar | |
-| Tres indicadores | 1. · 2. · 3. |
-| Terminó bien si… | Una regla que se responde sí o no y que otra persona puede verificar |
-| No vamos a construir | |
+| Usuario y decisión | Autoridades de Medellín anualmente|
+| Pregunta |Cantidad de accidentes de motociclistas año 2021|
+| Fuente con API |https://www.datos.gov.co/dataset/Incidentes-Viales-con-Motos/6v9g-zujz/about_data|
+| Qué representa una fila |Contiene datos de accidentes, como lugar, hora, día y año, que se han registrado en  el municipio de medellín en el año 2021|
+| Campo que la identifica |id|
+| Cada cuánto se actualiza |cada año|
+| Dato a confirmar |Cantidad de accidentes de motociclistas año 2021|
+| Tres indicadores |Cantidad total de choques, Numero de incidentes por comunas, Frecuencia de choques horas pico|
+| Terminó bien si… |Si se logra generar los reportes de accidentlidad sin errores.|
+| No vamos a construir |Una descripcion de modelos y marcas de motocicletas involucradas en los accidentes|
 
 ## Contrato de datos
 
