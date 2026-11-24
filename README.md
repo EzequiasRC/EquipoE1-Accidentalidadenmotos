@@ -6,7 +6,7 @@ Equipo E1 · Análisis de Datos Intermedio · Estud-IA (Capa 2)
 
 | Campo | Respuesta |
 |---|---|
-| Usuario y decisión | Autoridades de Medellín anualmente|
+| Usuario y decisión | Secretaría de tránsito alcaldía de Medellín - anualmente|
 | Pregunta |Cantidad de accidentes de motociclistas año 2021|
 | Fuente con API |https://www.datos.gov.co/dataset/Incidentes-Viales-con-Motos/6v9g-zujz/about_data|
 | Qué representa una fila |Contiene datos de accidentes, como lugar, hora, día y año, que se han registrado en  el municipio de medellín en el año 2021|
