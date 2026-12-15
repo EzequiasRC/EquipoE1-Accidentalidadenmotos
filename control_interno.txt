@@ -1,0 +1,12 @@
+('NRO_RADICADO', 'AÑO_INCIDENTE', 'FECHA_INCIDENTE', 'HORA_INCIDENTE', 'CLASE_INCIDENTE', 'GRAVEDAD_INCIDENTE', 'DIRECCION', 'ZONA', 'Diseño Vía')
+OK filas de Excel por año esperado [35001, 26271] observado [35001, 26271]
+OK radicados vacíos esperado 0 observado 0
+OK filas distintas por radicado sin conflictos esperado 46954 observado 46954
+OK casos esperado [26804, 20150] observado [26804, 20150]
+OK fatales esperado [102, 112] observado [102, 112]
+OK comunas 4 y 9 de 2020 esperado [1223, 1002] observado [1223, 1002]
+2019 meses 12 pico (1949, 17)
+2020 meses 12 pico (1403, 17)
+OK filas del CSV esperado 43 observado 43
+OK zonas faltantes o adicionales esperado set() observado set()
+OK diferencias en 43 × 19 celdas esperado [] observado []
