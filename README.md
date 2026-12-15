@@ -18,7 +18,7 @@ Al preparar el plan anual, la Secretaría debe decidir dónde y cuándo evaluar 
 
 Una fila de origen registra un incidente y puede repetirse. Para contar un siniestro usamos año y número de radicado. Ningún radicado del corte corregido aparece con dos registros distintos. No identificamos una llave única para cada copia de origen.
 
-**Control del corte revisado el 15/12/2026.** Comparamos los registros del consolidado con los resultados de BigQuery. Los dos años contienen los doce meses. La fecha de extracción original y la periodicidad oficial siguen pendientes de comprobación.
+**Control del corte revisado el 15/12/2026.** Comparamos los registros del consolidado con los resultados de BigQuery. Ambos años contienen los doce meses completos. La fuente tiene una periodicidad de actualización anual. La fecha de extracción original queda pendiente de comprobación.
 
 | Año | Filas del Excel | Copias adicionales | Siniestros únicos |
 |---|---:|---:|---:|
