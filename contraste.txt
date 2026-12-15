@@ -1,0 +1,5 @@
+SHA256 9cc981f85448d206bcb055abaa78d9f98483ed3cbba3eec0b3457ba224f15447
+Filas del archivo 223439 distintas literales del corte 61272 normalizadas 46954
+Diferencias antes de las asignaciones 6
+2019 35001 35001 26804 26804 3 0 OK
+2020 26271 26271 20150 20150 3 0 OK
